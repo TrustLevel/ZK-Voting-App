@@ -31,4 +31,4 @@ D. Output: Final close-out video
 Acceptance criteria: Final close-out video publicly available
 
 Evidence:
-- Close-out video: https://vimeo.com/1241673021
+- Close-out video: https://vimeo.com/1255790141
