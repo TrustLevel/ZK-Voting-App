@@ -281,7 +281,8 @@ While the vote is open it says *Results are not available yet. They are revealed
 voting period ends.* After the end it shows the per-option results as votes or points with
 their percentage, and for a weighted vote the line *N voters · M points distributed*.
 
-`*(screenshot to follow: Results by Option after the end of the vote)*`
+![Voting Statistics and Results by Option in the organiser dashboard](images/organiser-06-results-by-option.png)
+
 ![Public results page after the end of the vote](images/organiser-07-public-results.png)
 
 ---
