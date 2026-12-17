@@ -126,7 +126,7 @@ them directly, and each one ends with a **Next** button:
 
 The browser moves to the **Organiser Dashboard** of the new event.
 
-`*(screenshot to follow: Create New Voting Event form, Mainnet and Weighted selected, three options)*`
+![Create New Voting Event form with Mainnet, weighted voting and three options](images/organiser-01-create-event.png)
 
 Name, network, voting type, options and voting window are fixed once the event exists. Check
 them before you click **Create Event**.
@@ -147,7 +147,7 @@ Below the box, the setup steps **Configure Parameter**, **Invite Participants**,
 **Start Voting** and **Voting Results** show where you are. Step 1 is a read-only summary of
 what you entered; click **Next: Invite participants**.
 
-`*(screenshot to follow: Organiser Dashboard header with the network badge, the organiser link box and the four setup steps)*`
+![Organiser Dashboard with the network badge, the organiser link and the four setup steps](images/organiser-02-dashboard.png)
 
 ---
 
@@ -174,7 +174,7 @@ publish, so send the invitations when you are ready to run the vote, not weeks a
 
 Click **Next: Start voting** when the invitations are out.
 
-`*(screenshot to follow: Invite Participants with three addresses, one Registered, two Pending)*`
+![Participant list with three addresses, two registered and one pending](images/organiser-03-invite-participants.png)
 
 ---
 
@@ -209,7 +209,7 @@ Open **Start Voting** when you want to publish. The page shows, from top to bott
   funded. If nobody has registered yet, the red line *No participant has registered yet. Send
   the invitations and wait until at least one participant has registered.* tells you so.
 
-`*(screenshot to follow: Start Voting with the Before you publish box, 3 invited, 2 registered, 1 pending, and the fee deposit box)*`
+![Before you publish box on Preprod: 3 invited, 2 registered, 1 still pending](images/organiser-04-before-you-publish.png)
 
 Click **Publish Voting Event to Blockchain**. A status box appears right under the button and
 walks through two transactions:
@@ -228,8 +228,7 @@ walks through two transactions:
 The transactions are built and submitted by the voting service; your wallet only signs. The
 service never sees your keys, and your browser never talks to the blockchain directly.
 
-`*(screenshot to follow: wallet signature prompt during Step 1/2)*`
-`*(screenshot to follow: Event Published to Blockchain box with the explorer links)*`
+![Event Published to Blockchain box with policy IDs, transaction hashes and explorer links](images/organiser-05-event-published.png)
 
 From now on the event is live on-chain. Options, dates and the voter group cannot be changed.
 Participants who open their link see the vote as soon as the start time is reached.
@@ -257,8 +256,6 @@ The tally itself is written to the Cardano blockchain with every vote. A technic
 observer can read it there at any time. The application does not provide a way to hide it
 on-chain; see "What you can and cannot see" below.
 
-`*(screenshot to follow: Voting Results during the vote, turnout line visible)*`
-
 ---
 
 ## Step 6: After the end date
@@ -284,8 +281,9 @@ While the vote is open it says *Results are not available yet. They are revealed
 voting period ends.* After the end it shows the per-option results as votes or points with
 their percentage, and for a weighted vote the line *N voters · M points distributed*.
 
-`*(screenshot to follow: Results by Option after the end of the vote)*`
-`*(screenshot to follow: public results page)*`
+![Voting Statistics and Results by Option in the organiser dashboard](images/organiser-06-results-by-option.png)
+
+![Public results page after the end of the vote](images/organiser-07-public-results.png)
 
 ---
 

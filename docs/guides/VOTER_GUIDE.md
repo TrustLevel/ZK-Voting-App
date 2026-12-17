@@ -39,7 +39,7 @@ device.
 If you see **Invalid Invitation**, the link is incomplete or has expired. Invitation links are
 valid for seven days after they were sent. If yours has expired, ask the organiser.
 
-`*(screenshot to follow: event page after opening the invitation link, Register step active)*`
+![Event page after opening the invitation link, Register step active](images/voter-01-register-step.png)
 
 ---
 
@@ -61,8 +61,9 @@ participants who have registered by then. Registering does not cast a vote.
    recovered.
 4. Click **Register Commitment**. The box changes to **Registration Complete**.
 
-`*(screenshot to follow: Identity File Downloaded with the Keep this file safe warning)*`
-`*(screenshot to follow: Registration Complete)*`
+![Identity File Downloaded box with the Keep this file safe warning](images/voter-02-identity-file.png)
+
+![Registration Complete](images/voter-03-registration-complete.png)
 
 Your browser also keeps the identity in its local storage. If you vote from the same browser
 on the same device, you will not need the file. The file is your backup for any other device.
@@ -111,8 +112,9 @@ each one:
 
 Keep the tab open until you see **Vote Submitted**.
 
-`*(screenshot to follow: Select Your Choice with one option selected)*`
-`*(screenshot to follow: Generating ZK proof step)*`
+![Select Your Choice with one option selected](images/voter-04-select-choice.png)
+
+![Generating ZK proof step after submitting the vote](images/voter-05-zk-proof.png)
 
 ---
 
@@ -125,7 +127,7 @@ updated tally, but nothing that identifies you: no wallet address, no name, no e
 
 You can vote only once. A second attempt with the same identity is rejected.
 
-`*(screenshot to follow: Vote Submitted box with the explorer link)*`
+![Vote Submitted box with the explorer link](images/voter-06-vote-submitted.png)
 
 ---
 
