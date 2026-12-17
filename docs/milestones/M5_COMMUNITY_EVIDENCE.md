@@ -33,11 +33,13 @@ All forks: https://github.com/TrustLevel/ZK-Voting-App/forks
 
 ## Interested organisations
 
-| Organisation | Contact | Evidence |
+| Organisation | Contact | Details |
 |---|---|---|
-| Gimbalabs | Sebastián Pabón | Ran its own test events as organiser and published four of them on-chain: [questionnaire with the event and transaction record](../testing/interviews/VotingAppFeedback_Sebastián.md). Published the [announcement on the Cardano Forum](https://forum.cardano.org/t/from-the-great-builders-of-trustlevel-zk-voting-on-cardano-is-available-open-source-live-on-mainnet-and-on-the-preprod-testnet/157639). |
-| CHIL Stake Pool | Rodrigo Oyarzún | Ran its own test events as organiser and voter, including one complete vote on-chain ([vote transaction](https://preprod.cardanoscan.io/transaction/5dfdd59be3b83808e5103210f958d0ee4ef1866344f426e8e45ba6f5abe109f2)). Names the Cardano ambassadors, Catalyst and the DRep council as use cases: [questionnaire](../testing/interviews/VotingAppFeedback_Rodrigo.md), question 4. |
-| Photrek | Kenric Nelson | Confirmed by email in December 2026 that the app is being passed on to the team for testing. The team can be contacted by email for confirmation. |
-| Mesh | Jingles | The team can be contacted by email for confirmation. |
+| Gimbalabs | Sebastián Pabón ([X](https://x.com/andamioseb)) | Collaborative learning and open-source development community within the Cardano ecosystem. Ran its own test events: [questionnaire with transaction record](../testing/interviews/VotingAppFeedback_Sebastián.md), [forum announcement](https://forum.cardano.org/t/from-the-great-builders-of-trustlevel-zk-voting-on-cardano-is-available-open-source-live-on-mainnet-and-on-the-preprod-testnet/157639) |
+| CHIL Stake Pool | Rodrigo Oyarzún ([X](https://x.com/ChileStakepo)) | Cardano stake pool operator. Tested as organiser and voter: [questionnaire](../testing/interviews/VotingAppFeedback_Rodrigo.md), [vote transaction](https://preprod.cardanoscan.io/transaction/5dfdd59be3b83808e5103210f958d0ee4ef1866344f426e8e45ba6f5abe109f2) |
+| Mesh | Jingles ([X](https://x.com/jinglescode)) | Community-driven developer team in Cardano |
+| Photrek | Kenric Nelson ([X](https://x.com/KenricNelson)) | Pioneer in decentralized governance in Cardano and SingularityNet |
+| Sidan Lab | Hinson Wong ([X](https://x.com/hinsoncode)) | Open-source developer team building libraries and tools for Cardano |
+| Municipal council of Tamm, Germany | Talon ([X](https://x.com/Eyes_of_Talon)) | Interested in using the app for votes in council meetings |
 
-All contact persons listed above can be contacted to confirm their interest.
+All contacts listed above can be contacted for confirmation.
