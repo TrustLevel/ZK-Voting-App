@@ -39,3 +39,5 @@ All forks: https://github.com/TrustLevel/ZK-Voting-App/forks
 | CHIL Stake Pool | Rodrigo Oyarzún | Ran its own test events as organiser and voter, including one complete vote on-chain ([vote transaction](https://preprod.cardanoscan.io/transaction/5dfdd59be3b83808e5103210f958d0ee4ef1866344f426e8e45ba6f5abe109f2)). Names the Cardano ambassadors, Catalyst and the DRep council as use cases: [questionnaire](../testing/interviews/VotingAppFeedback_Rodrigo.md), question 4. |
 | Photrek | Kenric Nelson | Confirmed by email in December 2026 that the app is being passed on to the team for testing. The team can be contacted by email for confirmation. |
 | Mesh | Jingles | The team can be contacted by email for confirmation. |
+
+All contact persons listed above can be contacted to confirm their interest.
